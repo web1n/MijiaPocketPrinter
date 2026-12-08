@@ -1,0 +1,6 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference
+        app:key="bluetooth_connect_permission"
+        app:title="@string/bluetooth_permission_title"
+        app:selectable="true" />
+</PreferenceScreen>
