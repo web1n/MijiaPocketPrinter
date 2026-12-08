@@ -1,6 +1,14 @@
 <resources>
     <string name="app_name">MijiaPocketPrinter</string>
+    <string name="print_service_name">MijiaPocketPrinter</string>
     <string name="bluetooth_permission_title">Bluetooth connection permission</string>
     <string name="bluetooth_permission_granted">Allowed</string>
     <string name="bluetooth_permission_not_granted">Not allowed. Tap to permit connections to paired printers.</string>
+    <string name="paper_size_2x3">2 × 3 inch photo</string>
+    <string name="print_status_connecting">Connecting to the printer</string>
+    <string name="print_status_preparing">Preparing the print document</string>
+    <string name="print_status_preparing_page">Preparing page %1$d of %2$d</string>
+    <string name="print_status_sending_page">Sending page %1$d of %2$d</string>
+    <string name="print_status_printer_state">Printer state: %1$s</string>
+    <string name="print_status_completed">Printing completed</string>
 </resources>

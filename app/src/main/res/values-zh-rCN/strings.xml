@@ -1,6 +1,14 @@
 <resources>
     <string name="app_name">MijiaPocketPrinter</string>
+    <string name="print_service_name">MijiaPocketPrinter</string>
     <string name="bluetooth_permission_title">蓝牙连接权限</string>
     <string name="bluetooth_permission_granted">已授权</string>
     <string name="bluetooth_permission_not_granted">未授权，点按以允许连接已配对打印机</string>
+    <string name="paper_size_2x3">2 × 3 英寸照片</string>
+    <string name="print_status_connecting">正在连接打印机</string>
+    <string name="print_status_preparing">正在准备打印文档</string>
+    <string name="print_status_preparing_page">正在准备第 %1$d/%2$d 页</string>
+    <string name="print_status_sending_page">正在发送第 %1$d/%2$d 页</string>
+    <string name="print_status_printer_state">打印机状态：%1$s</string>
+    <string name="print_status_completed">打印完成</string>
 </resources>
